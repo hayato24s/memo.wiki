@@ -21,5 +21,7 @@
 
 ## Backend
 - Go
+- swag
+- migrate
 - MySQL or PostgreSQL
 - SchemaSpy
