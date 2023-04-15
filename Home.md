@@ -9,6 +9,15 @@
 
 
 # Development
+## Common
+- OpenAPI
+
+## Frontend
+- TypeScript
 - Next.js
 - Tailwind CSS
-- OpenAPI
+
+## Backend
+- Go
+- MySQL or PostgreSQL
+- SchemaSpy
