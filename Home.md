@@ -16,6 +16,8 @@
 - TypeScript
 - Next.js
 - Tailwind CSS
+- ESLint
+- Prettier
 
 ## Backend
 - Go
