@@ -14,10 +14,11 @@
 
 ## Frontend
 - TypeScript
-- Next.js
+- Next.js or Nuxt.js
 - Tailwind CSS
 - ESLint
 - Prettier
+- Vercel
 
 ## Backend
 - Go
