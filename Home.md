@@ -24,5 +24,6 @@
 - Go
 - swag
 - migrate
+- validator
 - MySQL or PostgreSQL
 - SchemaSpy
