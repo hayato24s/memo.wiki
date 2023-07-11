@@ -1,1 +1,0 @@
-- [SchemaSpy](https://schemaspy.org/)
