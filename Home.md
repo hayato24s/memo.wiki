@@ -13,7 +13,8 @@
 - [CLOUD NAVI](https://pfs.nifcloud.com/navi/)
 - [kenpapa](https://note.com/kenpapa)
 
-# Docker Error
+# Tips
+## Docker Error
 ```
 sudo rm -rf /var/run/docker
 sudo rm /var/run/docker.*
@@ -23,7 +24,7 @@ sudo rm -rf ~/Library/Containers/com.docker.docker
 - https://github.com/docker/for-mac/issues/6499#issuecomment-1263773762
 - https://stackoverflow.com/questions/41508511/docker-commands-hanging-with-no-response
 
-# 
+## Kill process
 ```.sh
 # Check processes
 ps -f -A -o pid,user,lstart,command
