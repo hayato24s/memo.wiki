@@ -30,3 +30,15 @@
 
 # Links
 - [Amazon VPCとは何か？使い方や構成例を詳しく解説](https://www.sbbit.jp/article/cont1/51188)
+
+## Python
+- [How to Optimize Data Transfers in CUDA C/C++](https://developer.nvidia.com/blog/how-optimize-data-transfers-cuda-cc/)
+- [PyTorchでの学習・推論を高速化するコツ集](https://qiita.com/sugulu_Ogawa_ISID/items/62f5f7adee083d96a587)
+
+## Go
+- [Goでの並行処理を徹底解剖！](https://zenn.dev/hsaki/books/golang-concurrency/viewer/intro)
+- [よくわかるcontextの使い方](https://zenn.dev/hsaki/books/golang-context/viewer/intro)
+
+## Others
+- [CLOUD NAVI](https://pfs.nifcloud.com/navi/)
+- [kenpapa](https://note.com/kenpapa)
