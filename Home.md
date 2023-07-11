@@ -24,10 +24,10 @@ sudo rm -rf ~/Library/Containers/com.docker.docker
 - https://stackoverflow.com/questions/41508511/docker-commands-hanging-with-no-response
 
 # 
-```
-// Check processes
+```.sh
+# Check processes
 ps -f -A -o pid,user,lstart,command
 
-// Kill specified process
+# Kill specified process
 kill -9 process-id
 ```
