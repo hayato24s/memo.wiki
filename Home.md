@@ -1,6 +1,4 @@
-- [redoc](https://github.com/Redocly/redoc)
-
-
+# Docker Error
 - `sudo rm -rf /var/run/docker`
 - `sudo rm /var/run/docker.*`
 - `sudo rm -rf ~/Library/Containers/com.docker.docker`
