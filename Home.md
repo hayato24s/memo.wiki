@@ -23,3 +23,11 @@ sudo rm -rf ~/Library/Containers/com.docker.docker
 - https://github.com/docker/for-mac/issues/6499#issuecomment-1263773762
 - https://stackoverflow.com/questions/41508511/docker-commands-hanging-with-no-response
 
+# 
+```
+// Check processes
+ps -f -A -o pid,user,lstart,command
+
+// Kill specified process
+kill -9 process-id
+```
