@@ -21,7 +21,6 @@ sudo rm -rf /var/run/docker
 sudo rm /var/run/docker.*
 sudo rm -rf ~/Library/Containers/com.docker.docker
 ```
-
 ### Ref
 - https://github.com/docker/for-mac/issues/6499#issuecomment-1263773762
 - https://stackoverflow.com/questions/41508511/docker-commands-hanging-with-no-response
