@@ -10,6 +10,9 @@
 - [Goでの並行処理を徹底解剖！](https://zenn.dev/hsaki/books/golang-concurrency/viewer/intro)
 - [よくわかるcontextの使い方](https://zenn.dev/hsaki/books/golang-context/viewer/intro)
 
+## DB
+- [MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと](https://techblog.raccoon.ne.jp/archives/1627262796.html)
+
 ## Others
 - [CLOUD NAVI](https://pfs.nifcloud.com/navi/)
 - [kenpapa](https://note.com/kenpapa)
