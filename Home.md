@@ -13,6 +13,9 @@
 ## DB
 - [MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと](https://techblog.raccoon.ne.jp/archives/1627262796.html)
 
+## Nuxt
+- [Nuxt 3を使いこなすために基礎から徹底解説](https://reffect.co.jp/vue/nuxt3/)
+
 ## Others
 - [CLOUD NAVI](https://pfs.nifcloud.com/navi/)
 - [kenpapa](https://note.com/kenpapa)
