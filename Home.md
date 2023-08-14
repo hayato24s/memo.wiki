@@ -15,6 +15,7 @@
 
 ## Nuxt
 - [Nuxt 3を使いこなすために基礎から徹底解説](https://reffect.co.jp/vue/nuxt3/)
+- [Adding ESLint and Prettier to Nuxt 3 ✨ (2023)](https://dev.to/tao/adding-eslint-and-prettier-to-nuxt-3-2023-5bg)
 
 ## Others
 - [CLOUD NAVI](https://pfs.nifcloud.com/navi/)
